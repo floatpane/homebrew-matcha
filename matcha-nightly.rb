@@ -1,25 +1,25 @@
 class MatchaNightly < Formula
   desc "A beautiful and functional email client for your terminal (nightly)"
   homepage "https://matcha.email"
-  version "nightly-90e657a"
+  version "nightly-12aa182"
 
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/floatpane/matcha/releases/download/nightlyv0/matcha_nightly_darwin_amd64.tar.gz"
-      sha256 "a79d802dd1c36b9227ca9abaff38c3423fb1f596ad382b5eca1296c6475c934f"
+      sha256 "484eb8b4b604f70264822fb5d48911aff48e05fa625e69ac0eb9e5acb42345e5"
     else
       url "https://github.com/floatpane/matcha/releases/download/nightlyv0/matcha_nightly_darwin_arm64.tar.gz"
-      sha256 "061230250ba097b72ff27421f6d3a8784673a15c413e9534baab866d889cf22e"
+      sha256 "7d599f9fcaa276a50d456406eb27561d5f8c49b4b485ab515f8dfe2c5ce8be7e"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
       url "https://github.com/floatpane/matcha/releases/download/nightlyv0/matcha_nightly_linux_amd64.tar.gz"
-      sha256 "6ba3828feea81b9b5880d8cd7362dd13b5eb0153d38a9c5f81ed00af633c16ed"
+      sha256 "15fb3c56a1c8e6aa3d5a4a6c18d4df4ad5414e55b23a7ac0ebfc1b960d9fa0d4"
     else
       url "https://github.com/floatpane/matcha/releases/download/nightlyv0/matcha_nightly_linux_arm64.tar.gz"
-      sha256 "e858a300d976a8d2fc4ec9f64c8b048f56127190e9f839158be44a2791144d19"
+      sha256 "a52f4d7671f68d5e13bc92d690d6bb6532aa54cad3d0456b980e770a92faa714"
     end
   end
 
